@@ -1,0 +1,13 @@
+project:
+  name: apple-books-review-analysis
+  description: Public Apple Books review analysis portfolio project
+
+data:
+  raw_dir: data/raw
+  interim_dir: data/interim
+  processed_dir: data/processed
+
+modeling:
+  low_rating_threshold: 2
+  random_seed: 42
+
